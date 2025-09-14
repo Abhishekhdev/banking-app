@@ -1,0 +1,1 @@
+to run the project : java -cp src\main\java app.BankingApp
